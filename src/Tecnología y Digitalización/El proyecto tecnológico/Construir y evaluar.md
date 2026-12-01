@@ -15,7 +15,7 @@ fecha: 2026-07-06
 
 ## Definición
 
-Con los planos, el listado de materiales y el presupuesto — [[Diseñar: documentos técnicos]] — empieza la construcción. Conviene vigilar el proceso a diario para no salirse de los plazos y detectar fallos pronto. Para eso sirve la hoja de procesos: un documento donde cada día se anota qué se ha hecho, quién lo ha hecho, qué dificultades han surgido y qué cambios se han introducido.
+Con los planos, el listado de materiales y el presupuesto — [[Diseñar- documentos técnicos|Diseñar: documentos técnicos]] — empieza la construcción. Conviene vigilar el proceso a diario para no salirse de los plazos y detectar fallos pronto. Para eso sirve la hoja de procesos: un documento donde cada día se anota qué se ha hecho, quién lo ha hecho, qué dificultades han surgido y qué cambios se han introducido.
 
 Terminado el prototipo, toca evaluarlo: comprobar que cumple los condicionantes de partida y que funciona como se esperaba. También se evalúan el proceso constructivo y la planificación, recogiendo impresiones de posibles usuarios.
 

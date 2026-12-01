@@ -20,8 +20,8 @@ permalink: "/temas/mecanismos/"
 - [[Piñón-cremallera y tornillo-tuerca]]
 - [[Biela-manivela y leva-excéntrica]]
 - [[Otros mecanismos]]
-- [[Drones: sistemas mecánicos de vuelo]]
-- [[Vocabulario bilingüe: Mecanismos]]
+- [[Drones- sistemas mecánicos de vuelo|Drones: sistemas mecánicos de vuelo]]
+- [[Vocabulario bilingüe Mecanismos|Vocabulario bilingüe: Mecanismos]]
 
 ---
 

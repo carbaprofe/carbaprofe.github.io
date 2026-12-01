@@ -28,7 +28,7 @@ El desarrollo tecnológico tiene una doble cara. Influencia positiva: ha facilit
 
 Un teléfono de teclas y un smartphone no son "el mismo invento" — son innovaciones sucesivas resolviendo la misma necesidad de fondo: comunicarse a distancia. Cada versión adapta el producto anterior a nuevas condiciones (internet, cámaras, pantallas táctiles), sin que eso implique que la versión anterior "estuviera mal": simplemente dejó de ser la mejor respuesta disponible.
 
-Ante la presión constante para renovar los productos que ya funcionan, la actitud crítica importa: preguntarte si necesitas cambiar algo porque de verdad ha dejado de funcionar, o porque una campaña de promoción — [[Productos tecnológicos: ciclo comercial]] — te ha convencido de que lo necesitas.
+Ante la presión constante para renovar los productos que ya funcionan, la actitud crítica importa: preguntarte si necesitas cambiar algo porque de verdad ha dejado de funcionar, o porque una campaña de promoción — [[Productos tecnológicos- ciclo comercial|Productos tecnológicos: ciclo comercial]] — te ha convencido de que lo necesitas.
 
 ## Para saber más
 

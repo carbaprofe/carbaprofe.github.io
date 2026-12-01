@@ -43,6 +43,18 @@ fecha: 2026-07-06
 | Ciberacoso | Cyberbullying |
 | Bienestar digital | Digital wellbeing |
 | Etiqueta digital | Netiquette |
+| Emisor | Transmitter |
+| Receptor | Receiver |
+| Ancho de banda | Bandwidth |
+| Inalámbrico | Wireless |
+| Router | Router |
+| Servidor | Server |
+| Navegador | Browser |
+| Dirección IP | IP address |
+| Huella digital | Digital footprint |
+| Identidad digital | Digital identity |
+| Noticias falsas | Fake news |
+| Doble factor | Two-factor authentication |
 
 ## English → Español
 
@@ -73,10 +85,22 @@ fecha: 2026-07-06
 | Cyberbullying | Ciberacoso |
 | Digital wellbeing | Bienestar digital |
 | Netiquette | Etiqueta digital |
+| Transmitter | Emisor |
+| Receiver | Receptor |
+| Bandwidth | Ancho de banda |
+| Wireless | Inalámbrico |
+| Router | Router |
+| Server | Servidor |
+| Browser | Navegador |
+| IP address | Dirección IP |
+| Digital footprint | Huella digital |
+| Digital identity | Identidad digital |
+| Fake news | Noticias falsas |
+| Two-factor authentication | Doble factor |
 
 ## Clic.
 
-24 términos, recogidos de las píldoras de este tema — desde [[Hardware: el interior del ordenador]] hasta [[Bienestar digital: uso responsable de la tecnología]]. Fíjate en que varias palabras son prácticamente iguales en los dos idiomas (hardware, software, malware, phishing) — son préstamos directos del inglés que se usan igual en español.
+37 términos, recogidos de las píldoras de este tema — desde [[Publicación y difusión de proyectos]] hasta [[Bienestar digital- uso responsable de la tecnología|Bienestar digital: uso responsable de la tecnología]]. Fíjate en que varias palabras son prácticamente iguales en los dos idiomas (hardware, software, malware, phishing, router) — son préstamos directos del inglés que se usan igual en español.
 
 ## En el currículo
 
@@ -88,6 +112,6 @@ fecha: 2026-07-06
 ---
 
 <nav class="nav-conceptos">
-  <a href="/conceptos/tic-bienestar-digital/">← Bienestar digital</a>
+  <a href="/conceptos/tic-plataformas-aprendizaje/">← Plataformas de aprendizaje</a>
   <a href="/temas/tic-proceso-tecnologico/">Volver a TIC en proceso tecnológico →</a>
 </nav>

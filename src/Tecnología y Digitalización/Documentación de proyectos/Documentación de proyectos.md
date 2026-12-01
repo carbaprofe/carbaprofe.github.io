@@ -16,7 +16,7 @@ permalink: "/temas/documentacion-proyectos/"
 - [[Herramientas digitales para documentar un proyecto]]
 - [[Publicación y difusión de un proyecto]]
 - [[Comunicación y trabajo colaborativo en entornos virtuales]]
-- [[Vocabulario bilingüe: Documentación de proyectos]]
+- [[Vocabulario bilingüe- Documentación de proyectos|Vocabulario bilingüe: Documentación de proyectos]]
 
 ---
 

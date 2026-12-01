@@ -47,5 +47,5 @@ Un mismo dispositivo puede pertenecer a categorías distintas según cómo se us
 
 <nav class="nav-conceptos">
   <a href="/conceptos/tic-hardware/">← Hardware: el interior del ordenador</a>
-  <a href="/conceptos/tic-software/">Siguiente: Software →</a>
+  <a href="/temas/tic-proceso-tecnologico/">Volver a TIC en proceso tecnológico →</a>
 </nav>

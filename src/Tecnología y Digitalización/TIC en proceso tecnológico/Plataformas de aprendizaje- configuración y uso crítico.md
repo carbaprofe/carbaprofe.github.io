@@ -40,6 +40,6 @@ Un ejemplo de uso crítico: si en un foro de la plataforma alguien comparte un d
 ---
 
 <nav class="nav-conceptos">
-  <a href="/conceptos/tic-software/">← Software</a>
-  <a href="/conceptos/tic-propiedad-intelectual/">Siguiente: Propiedad intelectual y etiqueta digital →</a>
+  <a href="/conceptos/tic-almacenamiento-seguro/">← Organización y almacenamiento seguro</a>
+  <a href="/conceptos/tic-vocabulario/">Siguiente: Vocabulario bilingüe →</a>
 </nav>

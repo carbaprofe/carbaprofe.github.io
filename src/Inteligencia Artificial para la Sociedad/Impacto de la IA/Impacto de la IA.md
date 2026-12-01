@@ -12,8 +12,8 @@ permalink: "/temas/ia2-impacto/"
 
 ## Conceptos
 
-- [[El uso ético y responsable de la IA: riesgos y oportunidades]]
-- [[Casos reales: impactos positivos y negativos de la IA]]
+- [[El uso ético y responsable de la IA- riesgos y oportunidades|El uso ético y responsable de la IA: riesgos y oportunidades]]
+- [[Casos reales- impactos positivos y negativos de la IA|Casos reales: impactos positivos y negativos de la IA]]
 - [[El impacto de la IA en el empleo y la economía]]
 - [[Sesgos, discriminación y responsabilidad en el diseño de la IA]]
 - [[La legislación de la IA]]

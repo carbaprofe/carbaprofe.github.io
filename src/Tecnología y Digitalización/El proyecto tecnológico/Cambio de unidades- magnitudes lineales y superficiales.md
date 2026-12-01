@@ -32,7 +32,7 @@ Convertir 350 cm a metros con un factor de conversión:
 
 Los "cm" del principio se cancelan con los "cm" del denominador del factor, y solo queda "m".
 
-Ahora una superficie, siguiendo el ejemplo del [[Presupuesto: cálculo de costes de un proyecto]]: mides un tablero de contrachapado y te salen 120 cm × 60 cm. El precio está en €/m², así que necesitas el área en m², no en cm².
+Ahora una superficie, siguiendo el ejemplo del [[Presupuesto- cálculo de costes de un proyecto|Presupuesto: cálculo de costes de un proyecto]]: mides un tablero de contrachapado y te salen 120 cm × 60 cm. El precio está en €/m², así que necesitas el área en m², no en cm².
 
 Área = 120 cm × 60 cm = 7 200 cm²
 

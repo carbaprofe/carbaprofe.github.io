@@ -41,6 +41,6 @@ Perder un trabajo de clase la noche antes de entregarlo por un fallo del ordenad
 ---
 
 <nav class="nav-conceptos">
-  <a href="/conceptos/tic-propiedad-intelectual/">← Propiedad intelectual y etiqueta digital</a>
-  <a href="/conceptos/tic-seguridad-red/">Siguiente: Seguridad en la red →</a>
+  <a href="/conceptos/tic-bienestar-digital/">← Bienestar digital</a>
+  <a href="/conceptos/tic-plataformas-aprendizaje/">Siguiente: Plataformas de aprendizaje →</a>
 </nav>

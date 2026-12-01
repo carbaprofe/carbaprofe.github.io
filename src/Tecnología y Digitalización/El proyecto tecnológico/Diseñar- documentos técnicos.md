@@ -26,7 +26,7 @@ El **presupuesto** calcula el coste económico de la solución. En un taller esc
 
 ## Clic.
 
-Sigue el ejemplo de la mascarilla — [[Analizar: definir el problema]]. El plano indica sus medidas exactas (18 cm de alto, 3 cm de ancho en el lateral). El listado de materiales dice, sin ambigüedad, "1 m de tejido de polipropileno hidrófobo, 50 cm de cinta elástica, 15 cm de tira de aluminio". Y el presupuesto suma el coste unitario de cada uno hasta un coste total — en este caso, 0,68 €.
+Sigue el ejemplo de la mascarilla — [[Analizar- definir el problema|Analizar: definir el problema]]. El plano indica sus medidas exactas (18 cm de alto, 3 cm de ancho en el lateral). El listado de materiales dice, sin ambigüedad, "1 m de tejido de polipropileno hidrófobo, 50 cm de cinta elástica, 15 cm de tira de aluminio". Y el presupuesto suma el coste unitario de cada uno hasta un coste total — en este caso, 0,68 €.
 
 Fíjate en el nivel de detalle: nada se deja "aproximado". Esa precisión es la que evita sorpresas en la siguiente fase, cuando toca construir de verdad.
 

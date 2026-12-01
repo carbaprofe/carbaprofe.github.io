@@ -18,9 +18,9 @@ fecha: 2026-07-06
 
 Para resolver un problema técnico no se improvisa: se sigue un método de trabajo ordenado, el método de proyectos, dividido en cuatro bloques.
 
-**A. Analizar** — se detecta el problema o la necesidad, se investiga, se buscan soluciones posibles y se elige la más adecuada. Ver [[Analizar: definir el problema]] y [[Analizar: búsqueda de información y análisis de objetos]].
+**A. Analizar** — se detecta el problema o la necesidad, se investiga, se buscan soluciones posibles y se elige la más adecuada. Ver [[Analizar- definir el problema|Analizar: definir el problema]] y [[Analizar- búsqueda de información y análisis de objetos|Analizar: búsqueda de información y análisis de objetos]].
 
-**B. Diseñar** — se elabora la solución elegida con documentos técnicos: planos, listado de materiales y presupuesto. Ver [[Diseñar: documentos técnicos]].
+**B. Diseñar** — se elabora la solución elegida con documentos técnicos: planos, listado de materiales y presupuesto. Ver [[Diseñar- documentos técnicos|Diseñar: documentos técnicos]].
 
 **C. Construir** — se fabrica el producto, aplicando los conocimientos y materiales seleccionados. Ver [[Construir y evaluar]].
 

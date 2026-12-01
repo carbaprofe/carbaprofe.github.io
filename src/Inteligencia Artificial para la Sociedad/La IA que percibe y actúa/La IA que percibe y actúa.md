@@ -12,11 +12,11 @@ permalink: "/temas/ia3-percibe-actua/"
 
 ## Conceptos
 
-- [[La percepción: sensores y obtención de datos]]
+- [[La percepción- sensores y obtención de datos|La percepción: sensores y obtención de datos]]
 - [[Tipos de sensores en la inteligencia artificial]]
-- [[La actuación: movimiento, visualización y comunicación]]
+- [[La actuación- movimiento, visualización y comunicación|La actuación: movimiento, visualización y comunicación]]
 - [[Tipos de actuadores en la inteligencia artificial]]
-- [[La representación: simbólica y numérica]]
+- [[La representación- simbólica y numérica|La representación: simbólica y numérica]]
 
 ---
 

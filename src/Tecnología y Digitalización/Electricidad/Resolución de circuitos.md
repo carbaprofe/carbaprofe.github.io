@@ -16,7 +16,7 @@ fecha: 2026-07-06
 
 ## Definición
 
-Ya sabes distinguir un circuito en [[Circuitos eléctricos: serie y paralelo]]. Cuando un circuito tiene varias resistencias, calcular la intensidad y la tensión de cada una parece complicado — hasta que reduces todo el circuito a uno solo con una única resistencia equivalente, y aplicas la [[Ley de Ohm]] sobre ese circuito simplificado.
+Ya sabes distinguir un circuito en [[Circuitos eléctricos|Circuitos eléctricos: serie y paralelo]]. Cuando un circuito tiene varias resistencias, calcular la intensidad y la tensión de cada una parece complicado — hasta que reduces todo el circuito a uno solo con una única resistencia equivalente, y aplicas la [[Ley de Ohm]] sobre ese circuito simplificado.
 
 **En serie**, la resistencia equivalente es la suma de todas:
 

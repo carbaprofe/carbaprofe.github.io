@@ -12,13 +12,13 @@ permalink: "/temas/sistemas-control-robots/"
 
 ## Conceptos
 
-- [[Sistemas de control y robots: componentes y funcionamiento]]
+- [[Sistemas de control y robots- componentes y funcionamiento|Sistemas de control y robots: componentes y funcionamiento]]
 - [[Sensores]]
 - [[Actuadores]]
-- [[Controladores: la toma de decisiones de un sistema]]
+- [[Controladores- la toma de decisiones de un sistema|Controladores: la toma de decisiones de un sistema]]
 - [[Internet de las cosas (IoT)]]
 - [[Diseño y montaje de un robot sencillo]]
-- [[Vocabulario bilingüe: Sistemas de control y robots]]
+- [[Vocabulario bilingüe- Sistemas de control y robots|Vocabulario bilingüe: Sistemas de control y robots]]
 
 ---
 

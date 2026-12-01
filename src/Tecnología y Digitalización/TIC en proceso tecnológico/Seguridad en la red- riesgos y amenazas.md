@@ -6,7 +6,7 @@ permalink: "/conceptos/tic-seguridad-red/"
 materia: "Tecnología y Digitalización"
 curso: "2º ESO"
 bloque: "Bloque 5: Documentación e comunicación dixital"
-tags: [tecnología, TIC, ciberseguridad, malware, phishing, contraseñas, ESO]
+tags: [tecnología, TIC, ciberseguridad, malware, phishing, contraseñas, doble factor, HTTPS, ESO]
 fecha: 2026-07-06
 ---
 
@@ -21,6 +21,10 @@ El **malware** (software malicioso) es cualquier programa diseñado para dañar 
 El **phishing** es un engaño que busca que la víctima entregue información confidencial (contraseñas, datos bancarios) haciéndose pasar por una entidad de confianza — normalmente por correo electrónico o mensaje. Se reconoce por direcciones sospechosas, saludos genéricos, lenguaje urgente y enlaces a páginas que imitan a las reales.
 
 Para protegerse, las medidas básicas son: mantener el sistema y los programas actualizados, usar un antivirus, usar **contraseñas seguras** (largas, con combinación de mayúsculas, minúsculas, números y símbolos, distintas para cada servicio), y desconfiar de enlaces o archivos adjuntos de origen desconocido.
+
+Además de las contraseñas, hay sistemas más seguros. La **biometría** usa rasgos del cuerpo para identificarte: la huella dactilar, la cara o el iris. La **autenticación de doble factor** pide, además de la contraseña, una segunda clave que llega a otro dispositivo, como un código en el móvil.
+
+Las **redes Wi-Fi públicas** también tienen riesgos. Un atacante puede crear una red con un nombre conocido para que te conectes a ella y leer todo lo que envías: es el ataque de intermediario o ***man in the middle***. Para evitarlo, usa solo webs con **HTTPS** (con el candado en la barra de direcciones), mantén el software actualizado y no hagas compras ni entres en tus redes sociales desde redes abiertas.
 
 ## Clic.
 
@@ -42,6 +46,6 @@ Antes de hacer clic en un enlace de un correo o mensaje inesperado, tres comprob
 ---
 
 <nav class="nav-conceptos">
-  <a href="/conceptos/tic-almacenamiento-seguro/">← Organización y almacenamiento seguro</a>
+  <a href="/conceptos/tic-software/">← Software</a>
   <a href="/conceptos/tic-bienestar-digital/">Siguiente: Bienestar digital →</a>
 </nav>

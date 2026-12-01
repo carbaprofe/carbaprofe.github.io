@@ -19,7 +19,7 @@ La **propiedad intelectual** protege las obras literarias, artísticas o cientí
 
 No todo el contenido está protegido de la misma forma. Las **licencias Creative Commons**, creadas en 2001, permiten a un autor compartir su obra de forma legal fijando él mismo los límites de uso: si se puede usar con fines comerciales, si se pueden hacer obras derivadas, etc. Lo único que estas licencias siempre exigen es reconocer la autoría. Están a medio camino entre el copyright clásico ("todos los derechos reservados") y el dominio público ("ningún derecho reservado").
 
-La **etiqueta digital** (o netiqueta) son las normas de comportamiento en los entornos virtuales: tratar a los demás con respeto en foros y chats, no compartir contenido ajeno sin permiso, no publicar información o imágenes de otras personas sin su consentimiento, y mantener un tono adecuado en las comunicaciones escritas, donde es fácil malinterpretar el tono de un mensaje.
+La **etiqueta digital** (o netiqueta) son las normas de comportamiento en los entornos virtuales: tratar a los demás con respeto en foros y chats, no compartir contenido ajeno sin permiso, no publicar información o imágenes de otras personas sin su consentimiento, y mantener un tono adecuado en las comunicaciones escritas, donde es fácil malinterpretar el tono de un mensaje. Lo contrario es el **trol**: alguien que, escondido tras el anonimato, publica mensajes para provocar o molestar. Lo mejor es no seguirle el juego y denunciarlo en la plataforma.
 
 ## Clic.
 
@@ -41,6 +41,6 @@ Antes de usar una imagen encontrada en internet para un trabajo de clase, dos pr
 ---
 
 <nav class="nav-conceptos">
-  <a href="/conceptos/tic-plataformas-aprendizaje/">← Plataformas de aprendizaje</a>
-  <a href="/conceptos/tic-almacenamiento-seguro/">Siguiente: Organización y almacenamiento seguro →</a>
+  <a href="/conceptos/tic-identidad-digital/">← Identidad digital y fake news</a>
+  <a href="/conceptos/tic-software/">Siguiente: Software →</a>
 </nav>

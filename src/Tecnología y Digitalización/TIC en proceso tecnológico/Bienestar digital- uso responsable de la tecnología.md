@@ -43,5 +43,5 @@ Si algo incómodo pasa en internet —una foto compartida sin permiso, un chanta
 
 <nav class="nav-conceptos">
   <a href="/conceptos/tic-seguridad-red/">← Seguridad en la red</a>
-  <a href="/conceptos/tic-vocabulario/">Siguiente: Vocabulario bilingüe →</a>
+  <a href="/conceptos/tic-almacenamiento-seguro/">Siguiente: Organización y almacenamiento seguro →</a>
 </nav>

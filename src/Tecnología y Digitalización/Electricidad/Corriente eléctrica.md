@@ -19,7 +19,7 @@ Ya sabes que la electricidad es movimiento de electrones. La corriente eléctric
 
 Para que haya corriente hace falta algo que empuje a los electrones — un generador, como una pila — y un camino cerrado por el que puedan circular, un circuito. Sin camino cerrado no hay corriente, por mucha pila que pongas.
 
-La cantidad de corriente que circula se llama intensidad, se mide en amperios (A) y tiene su propia píldora — [[Magnitudes eléctricas: tensión, intensidad y resistencia]].
+La cantidad de corriente que circula se llama intensidad, se mide en amperios (A) y tiene su propia píldora — [[Magnitudes eléctricas|Magnitudes eléctricas: tensión, intensidad y resistencia]].
 
 Hay dos tipos de corriente. La corriente continua (CC) siempre fluye en la misma dirección — así funciona una pila. La corriente alterna (CA) cambia de dirección muchas veces por segundo — así llega la electricidad a los enchufes de tu casa. En el aula trabajamos con corriente continua: es más simple y más segura.
 

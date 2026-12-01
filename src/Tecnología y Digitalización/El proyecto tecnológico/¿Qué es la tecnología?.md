@@ -19,7 +19,7 @@ La tecnología es la combinación de ciencia y técnica: de los conocimientos y 
 
 Esa resolución de problemas se puede concretar de dos formas. Puede tomar la forma de un **objeto tecnológico**: algo físico —una herramienta, una máquina, un dispositivo— que ayuda al ser humano a hacer algo que antes no podía hacer o hacía peor. Pero también puede tomar la forma de un **procedimiento tecnológico**: un protocolo, una manera organizada de hacer las cosas, sin que exista necesariamente un objeto nuevo detrás. La tecnología no es solo lo que se construye; también es lo que se decide hacer, y en qué orden.
 
-La respuesta tecnológica a un problema sigue un método ordenado, el método de proyectos — tiene su propia píldora, [[El método de proyectos: las cuatro fases]]. Los productos o procedimientos que resultan de aplicarlo deben satisfacer necesidades reales cuidando el ahorro y la eficiencia: de recursos materiales, humanos y energéticos.
+La respuesta tecnológica a un problema sigue un método ordenado, el método de proyectos — tiene su propia píldora, [[El método de proyectos- las cuatro fases|El método de proyectos: las cuatro fases]]. Los productos o procedimientos que resultan de aplicarlo deben satisfacer necesidades reales cuidando el ahorro y la eficiencia: de recursos materiales, humanos y energéticos.
 
 Este tema no es un bloque más entre otros: es el hilo conductor de toda la materia. Cada proyecto que hagas — un mecanismo, un circuito, un programa — es, en el fondo, una aplicación de este mismo método.
 

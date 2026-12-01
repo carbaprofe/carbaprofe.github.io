@@ -94,7 +94,7 @@ fecha: 2026-07-06
 
 ## Clic.
 
-33 términos, los mismos que aparecen en las píldoras de este tema — desde [[Boceto, croquis y dibujo técnico]] hasta [[Impresión 3D: proceso y materiales]]. Fíjate en que varios términos ingleses no son una traducción literal del español: "perspectiva caballera" se dice *oblique projection*, no "cavalier projection", y "escuadra"/"cartabón" se distinguen en inglés por su ángulo (*45º* / *60º set square*) y no por un nombre propio.
+33 términos, los mismos que aparecen en las píldoras de este tema — desde [[Boceto, croquis y dibujo técnico]] hasta [[Impresión 3D- proceso y materiales|Impresión 3D: proceso y materiales]]. Fíjate en que varios términos ingleses no son una traducción literal del español: "perspectiva caballera" se dice *oblique projection*, no "cavalier projection", y "escuadra"/"cartabón" se distinguen en inglés por su ángulo (*45º* / *60º set square*) y no por un nombre propio.
 
 ## En el currículo
 

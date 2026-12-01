@@ -23,7 +23,7 @@ Existen tres tipos de escala. La **escala natural** se usa cuando las medidas de
 
 Aunque se puede usar cualquier escala, conviene emplear las **escalas normalizadas**, ya que las demás son difíciles de interpretar. Las más habituales son: de ampliación 50:1, 20:1, 10:1, 5:1, 2:1; de reducción para fabricación 1:2, 1:5, 1:10, 1:50, 1:100, 1:200; y de reducción para topografía 1:100, 1:500, 1:1.000, 1:2.000, 1:5.000, 1:10.000, 1:25.000, 1:50.000.
 
-Despejando la fórmula se puede calcular cualquiera de los tres valores: la medida real (d = E · r), la medida real a partir del dibujo (r = d / E), o la propia escala aplicada (E = d / r). Antes de aplicar la fórmula, las dos medidas deben estar en la **misma unidad** — por eso conviene dominar antes el [[Cambio de unidades: magnitudes lineales y superficiales]].
+Despejando la fórmula se puede calcular cualquiera de los tres valores: la medida real (d = E · r), la medida real a partir del dibujo (r = d / E), o la propia escala aplicada (E = d / r). Antes de aplicar la fórmula, las dos medidas deben estar en la **misma unidad** — por eso conviene dominar antes el [[Cambio de unidades- magnitudes lineales y superficiales|Cambio de unidades: magnitudes lineales y superficiales]].
 
 ## Clic.
 

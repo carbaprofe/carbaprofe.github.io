@@ -100,7 +100,7 @@ fecha: 2026-07-06
 
 ## Clic.
 
-36 términos, los mismos que aparecen en las píldoras de este tema — [[El método de proyectos: las cuatro fases]], [[Diseñar: documentos técnicos]]. Es vocabulario transversal: lo vas a reencontrar en cada proyecto del curso, no solo en este tema.
+36 términos, los mismos que aparecen en las píldoras de este tema — [[El método de proyectos- las cuatro fases|El método de proyectos: las cuatro fases]], [[Diseñar- documentos técnicos|Diseñar: documentos técnicos]]. Es vocabulario transversal: lo vas a reencontrar en cada proyecto del curso, no solo en este tema.
 
 ## En el currículo
 

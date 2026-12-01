@@ -90,7 +90,7 @@ fecha: 2026-07-06
 
 ## Clic.
 
-31 términos, los mismos que aparecen en todas las píldoras de este tema — [[Corriente eléctrica]], [[Magnitudes eléctricas: tensión, intensidad y resistencia]], [[Componentes característicos]]. Sirve tanto para repasar vocabulario antes de un test como para verificar que entiendes un término en el sentido inverso: tapa una columna y comprueba si recuerdas la otra.
+31 términos, los mismos que aparecen en todas las píldoras de este tema — [[Corriente eléctrica]], [[Magnitudes eléctricas|Magnitudes eléctricas: tensión, intensidad y resistencia]], [[Componentes característicos]]. Sirve tanto para repasar vocabulario antes de un test como para verificar que entiendes un término en el sentido inverso: tapa una columna y comprueba si recuerdas la otra.
 
 ## En el currículo
 

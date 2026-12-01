@@ -13,16 +13,16 @@ permalink: "/temas/proyecto-tecnologico/"
 ## Conceptos
 
 - [[¿Qué es la tecnología?]]
-- [[El método de proyectos: las cuatro fases]]
-- [[Analizar: definir el problema]]
-- [[Analizar: búsqueda de información y análisis de objetos]]
-- [[Diseñar: documentos técnicos]]
-- [[Cambio de unidades: magnitudes lineales y superficiales]]
-- [[Presupuesto: cálculo de costes de un proyecto]]
+- [[El método de proyectos- las cuatro fases|El método de proyectos: las cuatro fases]]
+- [[Analizar- definir el problema|Analizar: definir el problema]]
+- [[Analizar- búsqueda de información y análisis de objetos|Analizar: búsqueda de información y análisis de objetos]]
+- [[Diseñar- documentos técnicos|Diseñar: documentos técnicos]]
+- [[Cambio de unidades- magnitudes lineales y superficiales|Cambio de unidades: magnitudes lineales y superficiales]]
+- [[Presupuesto- cálculo de costes de un proyecto|Presupuesto: cálculo de costes de un proyecto]]
 - [[Construir y evaluar]]
-- [[Productos tecnológicos: ciclo comercial]]
-- [[Tecnología sostenible: innovación y obsolescencia]]
-- [[Vocabulario bilingüe: El proyecto tecnológico]]
+- [[Productos tecnológicos- ciclo comercial|Productos tecnológicos: ciclo comercial]]
+- [[Tecnología sostenible- innovación y obsolescencia|Tecnología sostenible: innovación y obsolescencia]]
+- [[Vocabulario bilingüe- El proyecto tecnológico|Vocabulario bilingüe: El proyecto tecnológico]]
 
 ---
 

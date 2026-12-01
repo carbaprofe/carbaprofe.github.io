@@ -16,7 +16,7 @@ fecha: 2026-07-06
 
 ## Definición
 
-Una vez definido el problema — [[Analizar: definir el problema]] — conviene estudiar objetos que ya resuelven necesidades parecidas. El análisis de un objeto se hace desde siete ámbitos distintos:
+Una vez definido el problema — [[Analizar- definir el problema|Analizar: definir el problema]] — conviene estudiar objetos que ya resuelven necesidades parecidas. El análisis de un objeto se hace desde siete ámbitos distintos:
 
 - **Morfológico**: su forma, tamaño, color.
 - **Funcional**: cómo funciona, para qué sirve, cómo se maneja.

@@ -18,11 +18,21 @@ fecha: 2026-07-06
 
 El **software** es el conjunto de programas e instrucciones que hacen funcionar el [[Hardware: el interior del ordenador|hardware]]. Sin software, el hardware no es más que un conjunto de componentes electrónicos incapaces de hacer nada útil.
 
-El **sistema operativo** es el programa principal: arranca el ordenador, organiza el hardware y los periféricos, y permite que funcionen el resto de las aplicaciones. Windows, LibreOffice OS... en realidad los más usados en el aula son Windows, macOS y las distribuciones de Linux.
+El **sistema operativo** es el programa principal: arranca el ordenador, organiza el hardware y los periféricos, y permite que funcionen el resto de las aplicaciones. Los más usados son Windows, macOS y las distribuciones de Linux; en los móviles, Android e iOS.
 
 Sobre el sistema operativo se instala el **software de aplicación**: programas de propósito concreto como un procesador de texto, un navegador o un editor de imágenes.
 
 Según su licencia de uso, el software se divide en dos grandes tipos. El **software propietario** pertenece a una empresa, que controla su código fuente y su distribución — solo puede usarse con las restricciones que fije el fabricante. El **software libre**, en cambio, puede ejecutarse, estudiarse, modificarse y redistribuirse libremente, porque su código fuente es público. LibreOffice, que se usa en el aula-taller, es software libre; Microsoft Word es software propietario.
+
+Las **licencias** concretan qué se puede hacer con cada programa:
+
+| Tipo | Qué permite | Ejemplos |
+|---|---|---|
+| **Software comercial** (propietario) | Se vende con ánimo de lucro; el código fuente es de la empresa | Microsoft Office, Windows |
+| **Freeware** | Gratuito, pero sigue siendo propietario: no se puede modificar | Avast, Adobe Flash Player |
+| **Software libre** | Usar, copiar, modificar y redistribuir; código fuente abierto | LibreOffice, GIMP, Audacity |
+| **Copyleft** | Licencia que obliga a que las versiones modificadas sigan siendo libres | — |
+| **Licencia GNU/GPL** | La licencia libre más usada, del Proyecto GNU; aplica el copyleft | Linux, GIMP |
 
 ## Clic.
 
@@ -44,6 +54,6 @@ La diferencia entre software libre y propietario no es solo si algo es gratis o 
 ---
 
 <nav class="nav-conceptos">
-  <a href="/conceptos/tic-perifericos/">← Periféricos</a>
-  <a href="/conceptos/tic-plataformas-aprendizaje/">Siguiente: Plataformas de aprendizaje →</a>
+  <a href="/conceptos/tic-propiedad-intelectual/">← Propiedad intelectual y etiqueta digital</a>
+  <a href="/conceptos/tic-seguridad-red/">Siguiente: Seguridad en la red →</a>
 </nav>

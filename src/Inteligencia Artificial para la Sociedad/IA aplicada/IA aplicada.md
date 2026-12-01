@@ -17,7 +17,7 @@ permalink: "/temas/ia5-aplicada/"
 - [[Los mundos virtuales]]
 - [[La inteligencia artificial generativa y predictiva]]
 - [[Los recomendadores inteligentes]]
-- [[La inteligencia artificial creativa: arte, música y cultura]]
+- [[La inteligencia artificial creativa- arte, música y cultura|La inteligencia artificial creativa: arte, música y cultura]]
 
 ---
 

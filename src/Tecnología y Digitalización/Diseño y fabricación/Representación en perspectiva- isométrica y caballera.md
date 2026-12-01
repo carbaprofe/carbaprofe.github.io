@@ -16,7 +16,7 @@ fecha: 2026-07-06
 
 ## Definición
 
-La **perspectiva** permite ver un objeto en tres dimensiones (3D) en un único dibujo, a diferencia de las [[Vistas de un objeto: alzado, planta y perfil]], que muestran cada cara por separado. Las dos perspectivas que se trabajan este curso son la isométrica y la caballera.
+La **perspectiva** permite ver un objeto en tres dimensiones (3D) en un único dibujo, a diferencia de las [[Vistas de un objeto- alzado, planta y perfil|Vistas de un objeto: alzado, planta y perfil]], que muestran cada cara por separado. Las dos perspectivas que se trabajan este curso son la isométrica y la caballera.
 
 En la **perspectiva isométrica** (*isométrico* significa "de igual medida") se dibujan los tres ejes con el mismo ángulo de separación entre ellos: 120°. Su ventaja es que las longitudes se mantienen reales en los tres ejes: si un lado mide 120 mm en las vistas, en la perspectiva isométrica también medirá 120 mm.
 

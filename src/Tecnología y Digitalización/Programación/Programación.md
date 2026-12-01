@@ -14,11 +14,11 @@ permalink: "/temas/programacion/"
 
 - [[Programación y algoritmos]]
 - [[Diagramas de flujo]]
-- [[Estructuras de control: secuencial, condicional y repetitiva]]
+- [[Estructuras de control- secuencial, condicional y repetitiva|Estructuras de control: secuencial, condicional y repetitiva]]
 - [[Programación por bloques con Blockly]]
 - [[Depuración de errores]]
 - [[Introducción a la inteligencia artificial]]
-- [[Vocabulario bilingüe: Programación]]
+- [[Vocabulario bilingüe- Programación|Vocabulario bilingüe: Programación]]
 
 ---
 

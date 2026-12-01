@@ -16,7 +16,7 @@ fecha: 2026-07-06
 
 ## Definición
 
-El presupuesto es el documento técnico —[[Diseñar: documentos técnicos]]— que calcula el coste económico de una solución a partir de los **medios materiales** que necesita: los componentes, materiales y piezas que se van a comprar o consumir para construirla.
+El presupuesto es el documento técnico —[[Diseñar- documentos técnicos|Diseñar: documentos técnicos]]— que calcula el coste económico de una solución a partir de los **medios materiales** que necesita: los componentes, materiales y piezas que se van a comprar o consumir para construirla.
 
 Cada fila del presupuesto recoge, para un medio material, estos datos:
 

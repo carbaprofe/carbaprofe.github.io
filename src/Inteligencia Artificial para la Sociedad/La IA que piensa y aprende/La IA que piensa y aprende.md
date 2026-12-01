@@ -12,10 +12,10 @@ permalink: "/temas/ia4-piensa-aprende/"
 
 ## Conceptos
 
-- [[El razonamiento: algoritmos y resolución de problemas]]
+- [[El razonamiento- algoritmos y resolución de problemas|El razonamiento: algoritmos y resolución de problemas]]
 - [[Algoritmos para la modelización de datos]]
-- [[El aprendizaje automático: ciencia de datos]]
-- [[El aprendizaje automático: ajuste de modelos y análisis de resultados]]
+- [[El aprendizaje automático- ciencia de datos|El aprendizaje automático: ciencia de datos]]
+- [[El aprendizaje automático- ajuste de modelos y análisis de resultados|El aprendizaje automático: ajuste de modelos y análisis de resultados]]
 
 ---
 

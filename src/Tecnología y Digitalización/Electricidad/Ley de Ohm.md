@@ -15,7 +15,7 @@ fecha: 2026-07-06
 
 ## Definición
 
-Ya conoces las tres magnitudes — [[Magnitudes eléctricas: tensión, intensidad y resistencia]]. La Ley de Ohm es la fórmula que las conecta:
+Ya conoces las tres magnitudes — [[Magnitudes eléctricas|Magnitudes eléctricas: tensión, intensidad y resistencia]]. La Ley de Ohm es la fórmula que las conecta:
 
 **V = I × R**
 
